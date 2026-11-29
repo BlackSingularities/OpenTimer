@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Zegar, budzik, stoper, minutnik, pomodoro i interwały w jednej aplikacji – dopracowane w każdym szczególe.</strong><br>
-  <em>Zegar, budzik, stoper, minutnik, pomodoro i interwały w jednej aplikacji – dopracowane w każdym szczególe.</em>
+  <em>Clock, alarm, stopwatch, timer, pomodoro and intervals in one app – polished down to the last detail.</em>
 </p>
 
 <p align="center">

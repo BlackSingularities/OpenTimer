@@ -11,13 +11,63 @@
       "title": "Cały czas w *jednej aplikacji*",
       "lead": "Zegary świata, budziki z drzemką, stoper z okrążeniami, kilka minutników naraz i kalkulator czasu.",
       "shots": [
-        { "src": "../screenshots/android/01-zegar.png", "caption": "Zegar" },
-        { "src": "../screenshots/android/02-budzik.png", "caption": "Budzik" },
-        { "src": "../screenshots/android/03-stoper.png", "caption": "Stoper" },
-        { "src": "../screenshots/android/04-minutnik.png", "caption": "Minutnik" }
+        {
+          "src": "../screenshots/android/01-zegar.png",
+          "caption": "Zegar"
+        },
+        {
+          "src": "../screenshots/android/02-budzik.png",
+          "caption": "Budzik"
+        },
+        {
+          "src": "../screenshots/android/03-stoper.png",
+          "caption": "Stoper"
+        },
+        {
+          "src": "../screenshots/android/04-minutnik.png",
+          "caption": "Minutnik"
+        }
       ],
-      "features": ["zegary świata", "budziki z dniami tygodnia", "okrążenia stopera", "kilka minutników naraz", "trening interwałowy", "kalkulator czasu"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "zegary świata",
+        "budziki z dniami tygodnia",
+        "okrążenia stopera",
+        "kilka minutników naraz",
+        "trening interwałowy",
+        "kalkulator czasu"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "All your time in *one app*",
+        "lead": "World clocks, alarms with snooze, a stopwatch with laps, several timers at once and a time calculator.",
+        "features": [
+          "world clocks",
+          "alarms by day of the week",
+          "stopwatch laps",
+          "several timers at once",
+          "interval training",
+          "time calculator"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Clock"
+          },
+          {
+            "caption": "Alarm"
+          },
+          {
+            "caption": "Stopwatch"
+          },
+          {
+            "caption": "Timer"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "clock · alarm · stopwatch · timer"
+  }
 }

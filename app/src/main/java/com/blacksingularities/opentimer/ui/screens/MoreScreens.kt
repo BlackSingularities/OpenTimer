@@ -23,6 +23,7 @@ import androidx.compose.material.icons.rounded.Email
 import androidx.compose.material.icons.rounded.BugReport
 import androidx.compose.material.icons.rounded.Celebration
 import androidx.compose.material.icons.rounded.Coffee
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.DirectionsRun
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Hotel
@@ -70,6 +71,7 @@ const val AUTHOR = "Adam Rędzikowski"
 const val AUTHOR_SITE = "redzikowski.com"
 const val AUTHOR_URL = "https://redzikowski.com"
 const val COFFEE_URL = "https://buycoffee.to/adamredzikowski"
+const val PAYPAL_URL = "https://paypal.me/AdamRedzikowski"
 
 /** Zakładka „Więcej”: narzędzia czasu, drzemka na szybko, ustawienia i informacje. */
 @Composable
@@ -194,6 +196,7 @@ fun AboutBlock(vm: AppViewModel) {
                 ActionRow(Icons.Rounded.BugReport, tr("Zgłoś błąd lub sugestię"), tr("Wiadomość trafia prosto do autora")) { open() }
             }
             ActionRow(Icons.Rounded.Coffee, tr("Postaw kawę"), tr("Wesprzyj rozwój na buycoffee.to")) { uri.openUri(COFFEE_URL) }
+            ActionRow(Icons.Rounded.Payments, "PayPal", tr("Wesprzyj rozwój przez PayPal")) { uri.openUri(PAYPAL_URL) }
         }
         Text(
             tr("Pomysł i wykonanie: {0} · {1}", AUTHOR, AUTHOR_SITE),
@@ -212,6 +215,8 @@ fun AboutScreen(vm: AppViewModel) {
     SubScreen(tr("O aplikacji"), onBack = { vm.back() }) {
         AboutBlock(vm)
         PillButton(tr("Postaw kawę"), modifier = Modifier.fillMaxWidth()) { uri.openUri(COFFEE_URL) }
+        Spacer(Modifier.height(8.dp))
+        PillButton("PayPal", modifier = Modifier.fillMaxWidth()) { uri.openUri(PAYPAL_URL) }
         Spacer(Modifier.height(8.dp))
     }
 }

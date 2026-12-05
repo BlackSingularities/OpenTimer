@@ -283,6 +283,7 @@ val En: Map<String, String> = mapOf(
     "Pomysł i wykonanie: {0}" to "Idea and build: {0}",
     "Postaw kawę" to "Buy a coffee",
     "Wesprzyj rozwój na buycoffee.to" to "Support the work on buycoffee.to",
+    "Wesprzyj rozwój przez PayPal" to "Support development via PayPal",
     "Pomysł i wykonanie: {0} · {1}" to "Idea and build: {0} · {1}",
     "minuta" to "minute",
     "minuty" to "minutes",

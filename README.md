@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://redzikowski.com/portfolio/opentimer"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenTimer?label=download&color=fe7d37&filter=v*"></a>
   <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <a href="https://paypal.me/AdamRedzikowski"><img alt="support PayPal" src="https://img.shields.io/badge/support-PayPal-0070ba"></a>
   <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
   <img alt="Wear OS" src="https://img.shields.io/badge/Wear%20OS-3%2B-4285F4">
 </p>
@@ -67,6 +68,7 @@ MIT
 **Pomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+<a href="https://paypal.me/AdamRedzikowski" target="_blank"><img src="https://img.shields.io/badge/PayPal-Wesprzyj%20przez%20PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white" height="46" alt="Wesprzyj przez PayPal"></a>
 
 ## Plakaty
 
